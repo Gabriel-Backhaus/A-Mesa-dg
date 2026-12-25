@@ -46,14 +46,6 @@
   text-decoration: none !important;
   box-sizing: border-box;
 }
-.mesa-banner-card::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.32) 65%, rgba(0,0,0,.14));
-  pointer-events: none;
-}
 .mesa-banner-card .mesa-banner-image {
   position: absolute;
   inset: 0;
@@ -93,7 +85,6 @@
   aspect-ratio: auto;
   color: var(--text-normal, #eee) !important;
 }
-.mesa-banner-card--text::after { background: none; }
 .mesa-banner-card--text .mesa-banner-title,
 .mesa-banner-item--unavailable .mesa-banner-title { text-shadow: none; }
 .mesa-banner-list .mesa-banner-item--unavailable {
