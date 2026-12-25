@@ -16,7 +16,7 @@ A sociedade alvabarba é organizada ao redor das casas familiares. A autoridade 
 
 A economia de Hoherschnee é baseada na mineração, pecuária de montanha e administração das rotas que atravessam o norte de Ana. Embora possua minas produtivas e manufaturas próprias, o kreis é mais conhecido por suas famílias mercantis, escribas e administradores do que por seus grandes centros industriais.
 
-Os Alvabarbas mantêm extensas relações comerciais com os demais povos anões, exportando prata, pedras preciosas e produtos manufaturados de alta qualidade. Após a [[A Mesa/Eventos/Guerra Anã\|Guerra Anã]], comerciantes de Hoherschnee se tornaram protagonistas nos acordos comerciais com [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]] e os reinos de [[Plagan\|Plagan]].
+Os Alvabarbas mantêm extensas relações comerciais com os demais povos anões, exportando prata, pedras preciosas e produtos manufaturados de alta qualidade. Após a [[A Mesa/Eventos/Guerra Anã\|Guerra Anã]], comerciantes de Hoherschnee se tornaram protagonistas nos acordos comerciais com [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]] e os reinos de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]].
 # Força Militar:
 
 Os exércitos de Hoherschnee são conhecidos por sua disciplina e hierarquia. Embora utilizem as mesmas armas e organizações militares dos demais povos, os Alvabarbas são particularmente respeitados pela qualidade de seus oficiais e estrategistas, e pela capacidade de coordenar grandes unidades. Seus exércitos são praticamente constituídos de schwere infanteri e bewachen.

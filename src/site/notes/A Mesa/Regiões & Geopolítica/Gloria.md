@@ -36,7 +36,7 @@ Ao norte localiza-se [[Feudunort\|Feudunort]], onde caracteriza-se o clima glaci
 
 As regiões centrais apresentam clima mais ameno, extensas regiões densamente arborizadas ocupam a maior parte do território imperial.
 
-Sua posição geográfica favorece tanto o comércio terrestre quanto marítimo, dominando importantes rotas comerciais com [[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]], [[A Mesa/Regiões & Geopolítica/Ana\|Ana]], [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]] e com os reinos de [[Plagan\|Plagan]].
+Sua posição geográfica favorece tanto o comércio terrestre quanto marítimo, dominando importantes rotas comerciais com [[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]], [[A Mesa/Regiões & Geopolítica/Ana\|Ana]], [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]] e com os reinos de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]].
 
 # Economia
 
@@ -71,7 +71,7 @@ Com [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]], compartilha ant
 
 [[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]] ocupa posição estratégica entre Glória e Ana. Apesar da proximidade cultural entre nórdicos e anões, os elfos mantêm contato constante com os povos do norte desde o primeiro século da Terceira Era, compartilhando rotas comerciais, acordos diplomáticos e frequentes intercâmbios culturais.
 
-Os reinos de [[Plagan\|Plagan]] constituem importantes parceiros comerciais, principalmente na aquisição de produtos manufaturados, medicamentos e artigos de luxo.
+Os reinos de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]] constituem importantes parceiros comerciais, principalmente na aquisição de produtos manufaturados, medicamentos e artigos de luxo.
 
 # As Pessoas
 

@@ -42,7 +42,7 @@ Os exércitos Vangor movem-se com velocidade surpreendente. Cada guerreiro carre
 
 O objetivo não é destruir o adversário aos poucos, mas atingir seus centros de comando, fortalezas e cidades antes que uma resposta organizada possa ser preparada. Os Vangor preferem campanhas rápidas, ofensivas e decisivas, concentrando suas forças em pontos estratégicos para romper linhas defensivas e explorar imediatamente qualquer vantagem obtida.
 ## Hrokar
-Os **Hrokar** formam o núcleo dos exércitos vangor. Equipados com escudos largos, lanças, machados e armaduras de malha ou placas. Guerreiros orcs equipados com aço de keluen são muito comuns, para o desgosto de [[Plagan\|Plagan]]. Atuam como infantaria pesada e são treinados para manter formações mesmo sob intensa pressão. Sua disciplina e resistência são consideradas tão importantes quanto sua força física.
+Os **Hrokar** formam o núcleo dos exércitos vangor. Equipados com escudos largos, lanças, machados e armaduras de malha ou placas. Guerreiros orcs equipados com aço de keluen são muito comuns, para o desgosto de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]]. Atuam como infantaria pesada e são treinados para manter formações mesmo sob intensa pressão. Sua disciplina e resistência são consideradas tão importantes quanto sua força física.
 ## Skorven
 Os **Skorven** são batedores especializados em reconhecimento, infiltração e sabotagem. Acostumados a operar em montanhas, costas rochosas e florestas, são responsáveis por localizar inimigos, mapear rotas, interromper linhas de suprimento e coletar informações antes das batalhas.
 ## Dzanir

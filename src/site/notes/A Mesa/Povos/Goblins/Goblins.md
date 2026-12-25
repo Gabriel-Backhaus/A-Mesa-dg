@@ -12,7 +12,7 @@ Ao longo da história, impérios [[A Mesa/Povos/Humanos/Humanos\|humanos]] ascen
 Os [[A Mesa/Povos/Goblins/Goblins de Aljanub\|goblins de Aljanub]], de [[Aljanub\|Aljanub]].
 Os [[A Mesa/Povos/Goblins/Goblins de Guerra\|goblins de Guerra]], de [[Guerra\|Guerra]].
 Os [[A Mesa/Povos/Goblins/Goblins de Lartuath\|goblins de Lartuath]], de [[Lartuath\|Lartuath]].
-Os [[A Mesa/Povos/Goblins/Goblins de Plagan\|goblins de Plagan]], de [[Plagan\|Plagan]].
+Os [[A Mesa/Povos/Goblins/Goblins de Plagan\|goblins de Plagan]], de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]].
 Os [[A Mesa/Povos/Goblins/Goblins de Toir\|goblins de Toir]], de [[Toir\|Toir]].
 
 # Religião:

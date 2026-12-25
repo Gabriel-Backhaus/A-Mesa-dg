@@ -10,7 +10,7 @@
 
 **Esperance** é a cidade mais antiga de [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]] e tradicionalmente considerada o berço da nação nostriana. Foi fundada em 170 T.E. pelo explorador plaganense [[Gonçalo de Arcos\|Gonçalo de Arcos]], que, após décadas de expedições às terras do norte, liderou o primeiro grupo de colonos disposto a estabelecer uma comunidade permanente além do [[Mare Magnum\|Mare Magnum]].
 
-Construída junto à foz de um grande rio e cercada por extensas planícies férteis, a vila rapidamente tornou-se ponto de chegada para novas caravanas e embarcações provenientes de [[Plagan\|Plagan]]. Durante quase um século, Esperance permaneceu como o principal centro das colônias do norte, servindo como base para a fundação de inúmeras outras comunidades.
+Construída junto à foz de um grande rio e cercada por extensas planícies férteis, a vila rapidamente tornou-se ponto de chegada para novas caravanas e embarcações provenientes de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]]. Durante quase um século, Esperance permaneceu como o principal centro das colônias do norte, servindo como base para a fundação de inúmeras outras comunidades.
 
 Mesmo após a criação de [[A Mesa/Regiões & Geopolítica/Alvora\|Alvora]] e a transferência da capital do reino, Esperance manteve sua importância econômica e histórica. Ainda hoje é considerada pelos nostrianos o local onde nasceu sua identidade como povo.
 

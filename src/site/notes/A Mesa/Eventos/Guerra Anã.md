@@ -6,13 +6,13 @@ A Guerra Anã foi um conflito ocorrido durante os primeiros séculos da [[A Mesa
 
 # Contexto da Guerra
 
-Durante séculos, os anões de [[A Mesa/Regiões & Geopolítica/Ana\|Ana]] dependeram de [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]] para acessar os mercados do restante do mundo. Grande parte das mercadorias anãs passava pela cidade de [[A Mesa/Regiões & Geopolítica/Elenvar\|Elenvar]], onde os elfos cobravam tarifas de passagem ou adquiriam produtos anões para revendê-los aos reinos de [[Plagan\|Plagan]] com lucro.
+Durante séculos, os anões de [[A Mesa/Regiões & Geopolítica/Ana\|Ana]] dependeram de [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]] para acessar os mercados do restante do mundo. Grande parte das mercadorias anãs passava pela cidade de [[A Mesa/Regiões & Geopolítica/Elenvar\|Elenvar]], onde os elfos cobravam tarifas de passagem ou adquiriam produtos anões para revendê-los aos reinos de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]] com lucro.
 
 Com o crescimento econômico de Ana, diversos governantes anões passaram a pressionar Gloria por condições comerciais mais vantajosas. As negociações fracassaram, levando o [[A Mesa/Povos/Anões/Anões#Gran-könig Suldar Hertz des Berges\|Gran-könig Suldar Hertz des Berges]] a ameaçar tomar o Canal de Luneth pela força.
 
 # O Conflito
 
-Com o início das hostilidades, [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]] declarou apoio aos anões, não apenas permitindo a passagem de tropas por seu território, como fornecendo mercenários nostrianos. Temendo a expansão de Ana, os elfos buscaram auxílio junto aos reinos de [[Plagan\|Plagan]], que ameaçaram intervir militarmente caso as forças agressoras atravessassem Agronostrum.
+Com o início das hostilidades, [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]] declarou apoio aos anões, não apenas permitindo a passagem de tropas por seu território, como fornecendo mercenários nostrianos. Temendo a expansão de Ana, os elfos buscaram auxílio junto aos reinos de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]], que ameaçaram intervir militarmente caso as forças agressoras atravessassem Agronostrum.
 
 A guerra produziu diversos confrontos terrestres e marítimos, incluindo o [[Cerco de Elenvar\|Cerco de Elenvar]], considerado por muitos historiadores o momento decisivo do conflito. Apesar dos avanços iniciais, os anões jamais conseguiram tomar a cidade ou controlar o Canal de Luneth.
 

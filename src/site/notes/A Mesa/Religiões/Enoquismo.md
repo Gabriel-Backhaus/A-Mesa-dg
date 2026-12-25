@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Religiões/Enoquismo/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Religiões/Enoquismo/","dg-note-properties":{"banner":"/img/user/Imagens/enoquismo.jpg"}}
 ---
 
 O **Enoquismo** é uma das principais religiões da [[Mesa\|Mesa]], originada nos eventos finais da [[A Mesa/Eventos/Segunda Era\|Segunda Era]] e fundamentada nos ensinamentos de [[Enoque\|Enoque]], um herói mortal que teria lutado ao lado dos anjos durante a [[Guerra Celeste\|Guerra Celeste]]. Após o selamento do chamado Sétimo Portão, Enoque teria recebido revelações divinas e se estabelecido em [[Mana\|Mana]], na região de [[Aljanub\|Aljanub]], onde fundou a primeira cidade da [[A Mesa/Eventos/Terceira Era\|Terceira Era]] e registrou o chamado _Livro de Enoque_, texto sagrado que serve como base doutrinária da religião.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Religiões/Animismo/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Religiões/Animismo/","dg-note-properties":{"banner":"/img/user/Imagens/animismo.jpg"}}
 ---
 
 Não é uma religião única, como o [[A Mesa/Religiões/Enoquismo\|Enoquismo]], mas sim, um conjunto de diversas pequenas religiões que cultuam espíritos mundanos, como dragões, elementais e entes.

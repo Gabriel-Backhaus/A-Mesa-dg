@@ -106,5 +106,5 @@ Com [[A Mesa/Regiões & Geopolítica/Agronostrum\|Agronostrum]], Ana mantém atu
 
 As relações com [[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]] remontam aos primeiros séculos da Terceira Era. Muito antes de estabelecerem contato regular com os [[A Mesa/Povos/Elfos/Elfos\|elfos]], os povos [[A Mesa/Povos/Humanos/Nórdicos\|nórdicos]] já comerciavam e conviviam com os anões das montanhas, influência que permanece perceptível até hoje em diversos aspectos linguísticos, culturais e econômicos.
 
-Com os reinos de [[Plagan\|Plagan]], Ana mantém relações predominantemente comerciais, exportando produtos manufaturados e importando tecidos, vinhos e especiarias do sul.
+Com os reinos de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]], Ana mantém relações predominantemente comerciais, exportando produtos manufaturados e importando tecidos, vinhos e especiarias do sul.
 

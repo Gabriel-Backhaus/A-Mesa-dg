@@ -8,7 +8,7 @@
 
 # Introdução
 
-Elenvar é uma cidade portuária localizada na costa meridional de [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]], às margens do [[Canal de Luneth\|Canal de Luneth]]. Por muitos séculos serviu como principal elo entre os mercados de [[Lartuath\|Lartuath]] e [[Plagan\|Plagan]], tornando-se um dos mais importantes centros comerciais da Mesa.
+Elenvar é uma cidade portuária localizada na costa meridional de [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]], às margens do [[Canal de Luneth\|Canal de Luneth]]. Por muitos séculos serviu como principal elo entre os mercados de [[Lartuath\|Lartuath]] e [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]], tornando-se um dos mais importantes centros comerciais da Mesa.
 
 Sua posição estratégica fez dela um entreposto mercantil importantíssimo e o principal motivo da [[A Mesa/Eventos/Guerra Anã\|Guerra Anã]], conflito que alterou permanentemente o equilíbrio político e econômico do norte.
 # História
@@ -19,7 +19,7 @@ Durante muito tempo, praticamente toda mercadoria destinada ao sul passava obrig
 
 Essa posição, contudo, também culminou na [[A Mesa/Eventos/Guerra Anã\|Guerra Anã]], durante a qual Elenvar sofreu um longo cerco sem jamais ser conquistada.
 
-Embora tenha preservado sua autonomia, o posterior [[Tratado de Altor\|Tratado de Altor]] retirou da cidade boa parte de sua antiga exclusividade comercial ao abrir rotas diretas entre os portos anões e os reinos de [[Plagan\|Plagan]].
+Embora tenha preservado sua autonomia, o posterior [[Tratado de Altor\|Tratado de Altor]] retirou da cidade boa parte de sua antiga exclusividade comercial ao abrir rotas diretas entre os portos anões e os reinos de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]].
 
 # O porto
 

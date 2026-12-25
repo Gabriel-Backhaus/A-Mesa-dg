@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Gael/","dg-note-properties":{"banner-links-Nações Gaélicas":["Ana","Gloria","Sundrar","Agronostrum"]}}
+{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Gael/","dg-note-properties":{"banner-links-Nações Gaélicas":["Ana","Gloria","Sundrar","Agronostrum"],"banner":"/img/user/Imagens/gael.jpg"}}
 ---
 
 
