@@ -1,0 +1,52 @@
+{% from "components/user/mesa-banner-utils.njk" import bannerUrl %}
+{% set links = bannerLinks or bannerlinks or (frontmatter and (frontmatter.bannerLinks or frontmatter["banner-links"])) or [] %}
+{# Hyphenated YAML keys are accessible through the current collection item's data. #}
+{% if not (links | length) and page and collections and collections.all %}
+  {% for current in collections.all %}
+    {% if ((page.inputPath and current.inputPath == page.inputPath) or current.url == page.url) and current.data %}
+      {% set links = current.data["banner-links"] or (current.data["dg-note-properties"] and current.data["dg-note-properties"]["banner-links"]) or [] %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% if links is string %}{% set links = links.split(",") %}{% endif %}
+{% if links and links is iterable and links is not string and links | length %}
+<nav class="mesa-banner-navigation" aria-label="Artigos relacionados">
+  <ul class="mesa-banner-list">
+  {% for requested in links %}
+    {% if requested and requested is string %}
+      {% set ref = requested | trim %}
+      {% if ref.indexOf("[[") == 0 and ref.lastIndexOf("]]") == ref.length - 2 %}
+        {% set ref = ref.slice(2, -2).split("|")[0] | trim %}
+      {% endif %}
+      {% if ref %}
+        {% set matches = [] %}
+        {% for target in collections.all %}
+          {% if target.url and target.data and target.inputPath and target.inputPath.indexOf("/notes/") != -1 and target.url != page.url %}
+            {% set targetLabel = target.data.title or target.fileSlug %}
+            {% if ref == target.url or ref == targetLabel or ref == target.fileSlug or ref == target.inputPath %}
+              {% set matches = matches.concat([target]) %}
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+        {% if matches | length == 1 %}
+          {% set target = matches[0] %}
+          {% set targetLabel = target.data.title or target.fileSlug %}
+          {% set cardSrc = bannerUrl(target.data.banner or (target.data.frontmatter and target.data.frontmatter.banner) or (target.data["dg-note-properties"] and target.data["dg-note-properties"].banner)) | trim %}
+          <li class="mesa-banner-item">
+            <a class="mesa-banner-card{% if not (cardSrc | length) %} mesa-banner-card--text{% endif %}" href="{{ target.url | escape }}">
+              {% if cardSrc | length %}<img class="mesa-banner-image" src="{{ cardSrc | escape }}" alt="" loading="lazy" decoding="async">{% endif %}
+              <span class="mesa-banner-title">{{ targetLabel | escape }}</span>
+            </a>
+          </li>
+        {% else %}
+          <li class="mesa-banner-item mesa-banner-item--unavailable">
+            <span class="mesa-banner-title">{{ ref | escape }}</span>
+            <small>{% if matches | length > 1 %}Destino ambíguo{% else %}Artigo indisponível{% endif %}</small>
+          </li>
+        {% endif %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  </ul>
+</nav>
+{% endif %}

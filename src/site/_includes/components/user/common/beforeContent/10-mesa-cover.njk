@@ -1,0 +1,15 @@
+{% from "components/user/mesa-banner-utils.njk" import bannerUrl %}
+{% set coverValue = banner or (frontmatter and frontmatter.banner) or "" %}
+{% if not coverValue and page and collections and collections.all %}
+  {% for current in collections.all %}
+    {% if ((page.inputPath and current.inputPath == page.inputPath) or current.url == page.url) and current.data and current.data["dg-note-properties"] and current.data["dg-note-properties"].banner %}
+      {% set coverValue = current.data["dg-note-properties"].banner %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% set coverSrc = bannerUrl(coverValue) | trim %}
+{% if coverSrc | length %}
+  <figure class="mesa-cover">
+    <img src="{{ coverSrc | escape }}" alt="" decoding="async">
+  </figure>
+{% endif %}
