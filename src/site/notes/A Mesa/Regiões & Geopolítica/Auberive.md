@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Auberive/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Auberive/","dg-note-properties":{"banner":"/img/user/Imagens/auberive.jpg"}}
 ---
 
 > _"De um lado da montanha vi homens abrindo caminho com pás através da neve. Do outro, trabalhadores semidespidos, próximos a um rio de pedra incandescente."_  

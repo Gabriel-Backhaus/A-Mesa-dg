@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Gloria/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Gloria/","dg-note-properties":{"banner":"/img/user/Imagens/gloria.jpg"}}
 ---
 
 > _"Uma das principais potências econômicas e culturais do mundo ocidental."_

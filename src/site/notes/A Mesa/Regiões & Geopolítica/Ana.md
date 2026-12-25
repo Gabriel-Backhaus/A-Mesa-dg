@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Ana/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Ana/","dg-note-properties":{"banner":"/img/user/Imagens/ana.jpg"}}
 ---
 
 > _"Quando me disseram que Ana havia sido erguida em menos de um século imaginei uma nação improvisada e frágil. Nada poderia estar mais distante da realidade."_

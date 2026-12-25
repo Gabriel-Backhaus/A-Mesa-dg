@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Sundrar/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Regiões & Geopolítica/Sundrar/","dg-note-properties":{"banner":"/img/user/Imagens/sundrar.jpg"}}
 ---
 
 > *"Não tomaram qualquer partido durante a [[A Mesa/Eventos/Guerra Anã\|Guerra Anã]], ou seria mais preciso dizer que tomaram os dois. Hoje percebe-se o quanto isso foi benéfico para eles."*
