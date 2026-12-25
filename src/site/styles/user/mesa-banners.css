@@ -172,34 +172,36 @@ main.content > header:has(+ .mesa-cover) > h1 {
   main.content > header + .mesa-cover { aspect-ratio: 1 / 1; }
 }
 
-/* Navegação em duas colunas quando há espaço suficiente. */
+/* Banners quadrados: quatro colunas no desktop, duas em telas estreitas. */
 .mesa-banner-navigation {
   container-type: inline-size;
 }
-
-@container (min-width: 480px) {
-  .mesa-banner-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1rem;
-  }
-
-  .mesa-banner-card:not(.mesa-banner-card--text) {
-    /* Altura equivalente ao banner antigo de largura inteira (5:1). */
-    aspect-ratio: auto;
-    min-height: max(86px, 20cqi);
-  }
-
-  .mesa-banner-title {
-    font-size: 1.25rem;
-    overflow-wrap: anywhere;
-  }
+.mesa-banner-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .7rem;
+}
+.mesa-banner-list .mesa-banner-item {
+  min-width: 0;
+}
+.mesa-banner-card:not(.mesa-banner-card--text) {
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  padding: .65rem .75rem;
+}
+.mesa-banner-title {
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
 }
 
-/* Preserva a altura anterior também quando a regra móvel de 3.8:1 se aplica. */
-@media (max-width: 600px) {
-  @container (min-width: 480px) {
-    .mesa-banner-card:not(.mesa-banner-card--text) {
-      min-height: max(86px, 26.3158cqi);
-    }
+@container (min-width: 520px) {
+  .mesa-banner-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .mesa-banner-card:not(.mesa-banner-card--text) {
+    padding: .5rem .6rem;
+  }
+  .mesa-banner-title {
+    font-size: clamp(.85rem, 2cqi, 1.05rem);
   }
 }
