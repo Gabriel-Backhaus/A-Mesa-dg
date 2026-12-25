@@ -6,7 +6,7 @@
 > 
 > — [[A Mesa/Personalidades/Professor Álvaro de Oliveira\|Professor Álvaro de Oliveira]], 432 T.E.
 
-**Ana** é o império ancestral dos [[A Mesa/Povos/Anões/Anões\|anões]] de [[Gaeliam\|Gaeliam]] e uma das mais antigas nações do mundo. Estende-se por uma vasta cordilheira ao norte do continente, onde montanhas, vales férteis e fortalezas de pedra moldaram uma civilização reconhecida por sua engenharia, metalurgia e organização social.
+**Ana** é o império ancestral dos [[A Mesa/Povos/Anões/Anões\|anões]] de [[A Mesa/Regiões & Geopolítica/Gael\|Gael]] e uma das mais antigas nações do mundo. Estende-se por uma vasta cordilheira ao norte do continente, onde montanhas, vales férteis e fortalezas de pedra moldaram uma civilização reconhecida por sua engenharia, metalurgia e organização social.
 
 Diferentemente da maioria dos reinos, Ana não constitui um Estado centralizado. O reino é formado por quatro **kreisens** semi-soberanos, governados por seus próprios **königs**, unidos sob a autoridade do **Gran-könig**, cuja função principal é preservar a unidade entre os povos anões.
 
@@ -58,7 +58,7 @@ A sucessão entre os anões privilegia o reconhecimento da comunidade tanto quan
 
 # Geografia
 
-Ana ocupa praticamente toda a grande cordilheira central de Gaeliam, e é quase que completamente compreendida por ela.
+Ana ocupa praticamente toda a grande cordilheira central de Gael, e é quase que completamente compreendida por ela.
 
 Ao norte encontram-se as montanhas geladas de **Hoherschnee**, caracterizadas por picos elevados, geleiras permanentes e vales estreitos.
 
@@ -98,7 +98,7 @@ Tradicionalmente, os exércitos dividem-se em:
 
 # Relações Exteriores
 
-Ana mantém relações diplomáticas com praticamente todos os grandes reinos de Gaeliam.
+Ana mantém relações diplomáticas com praticamente todos os grandes reinos de Gael.
 
 Com [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]], compartilha séculos de comércio, intercâmbio técnico e rivalidade política. A [[A Mesa/Eventos/Guerra Anã\|Guerra Anã]] marcou profundamente a história de ambos os povos, mas a paz firmada por [[Suldar Hertz dos Berges\|Suldar Hertz dos Berges]] inaugurou um período de relações pragmáticas e cooperação econômica.
 

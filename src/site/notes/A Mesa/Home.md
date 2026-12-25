@@ -11,7 +11,7 @@
 	5. [[A Mesa/Povos/Humanos/Humanos\|Humanos]]
 	6. [[A Mesa/Povos/Orcs/Orcs\|Orcs]]
 2. Continentes:
-	1. [[Lartuath\|Lartuath]]
+	1. [[A Mesa/Regiões & Geopolítica/Gael\|Gael]]
 	2. [[Toir\|Toir]]
 	3. [[Plagan\|Plagan]]
 	4. [[Aljanub\|Aljanub]]

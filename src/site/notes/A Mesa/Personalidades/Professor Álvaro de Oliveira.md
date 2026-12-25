@@ -12,7 +12,7 @@ Aos dezoito anos embarcou para Elenvar como funcionário de um navio mercantil, 
 
 Essas correspondências despertaram o interesse de estudiosos da Academia de [[Corvin Benfactor\|Corvin Benfactor]], em Altor. Aos vinte e um anos, incentivado pela instituição e pela possibilidade de viver de seus escritos, abandonou definitivamente a carreira de escriba comercial para dedicar-se às viagens.
 
-Durante as décadas seguintes percorreu grande parte de Gaeliam e, mais tarde, Aljanub, registrando povos, costumes, religiões, paisagens e acontecimentos que poucos [[A Mesa/Povos/Humanos/Plaganenses\|plaganenses]] haviam testemunhado diretamente.
+Durante as décadas seguintes percorreu grande parte de Gael e, mais tarde, Aljanub, registrando povos, costumes, religiões, paisagens e acontecimentos que poucos [[A Mesa/Povos/Humanos/Plaganenses\|plaganenses]] haviam testemunhado diretamente.
 
 ## Método
 
@@ -24,7 +24,7 @@ Também era conhecido por admitir sua própria ignorância. Diversos manuscritos
 
 ## Legado
 
-As cartas reunidas por Álvaro constituem um dos mais antigos e importantes registros da Terceira Era sobre os povos de Gaeliam e Aljanub. Embora algumas descrições tenham sido posteriormente corrigidas ou reinterpretadas, sua obra permanece como referência fundamental para historiadores e cronistas.
+As cartas reunidas por Álvaro constituem um dos mais antigos e importantes registros da Terceira Era sobre os povos de Gael e Aljanub. Embora algumas descrições tenham sido posteriormente corrigidas ou reinterpretadas, sua obra permanece como referência fundamental para historiadores e cronistas.
 
 Seu trabalho também contribuiu decisivamente para o crescimento da Academia de Corvin Benfactor, que transformou o estudo sistemático de terras estrangeiras em uma de suas principais tradições.
 

@@ -8,7 +8,7 @@
 
 # História
 
-Glória é uma das nações mais antigas de [[Gaeliam\|Gaeliam]]. Sua história remonta à [[A Mesa/Eventos/Primeira Era\|Primeira Era]], quando os [[A Mesa/Povos/Elfos/Elfos\|elfos]] estabeleceram vastos domínios, e ergueram cidades cuja beleza e sofisticação permaneceram como referência para inúmeras gerações.
+Glória é uma das nações mais antigas de [[A Mesa/Regiões & Geopolítica/Gael\|Gael]]. Sua história remonta à [[A Mesa/Eventos/Primeira Era\|Primeira Era]], quando os [[A Mesa/Povos/Elfos/Elfos\|elfos]] estabeleceram vastos domínios, e ergueram cidades cuja beleza e sofisticação permaneceram como referência para inúmeras gerações.
 
 A [[A Mesa/Eventos/Segunda Era\|Segunda Era]], no entanto, trouxe a ruía do antigo império. Reinos desapareceram, cidades foram abandonadas e praticamente todo o conhecimento acumulado acabou perdido. Ainda assim, ao contrário de muitos povos, os elfos preservaram parte significativa de sua tradição, transmitida de geração para geração através dos séculos do período das trevas.
 
@@ -30,7 +30,7 @@ A religião ocupa posição central na vida pública. Sacerdotes das diversas tr
 
 # Geografia
 
-Glória ocupa extensos territórios florestais do norte de Gaeliam, abrangendo bosques, rios, planícies e regiões montanhosas:
+Glória ocupa extensos territórios florestais do norte de Gael, abrangendo bosques, rios, planícies e regiões montanhosas:
 
 Ao norte localiza-se [[Feudunort\|Feudunort]], onde caracteriza-se o clima glacial com intensa atividade vulcânica e formação de rios de lava.
 
@@ -40,7 +40,7 @@ Sua posição geográfica favorece tanto o comércio terrestre quanto marítimo,
 
 # Economia
 
-Glória possui uma das economias mais diversificadas de Gaeliam.
+Glória possui uma das economias mais diversificadas de Gael.
 
 Suas florestas fornecem madeira e recursos vegetais de excelente qualidade, assim como alimentos capazes de abastecer boa parte da população imperial.
 
@@ -63,7 +63,7 @@ Os exércitos élficos destacam-se pela disciplina, logística eficiente e eleva
 
 # Relações Exteriores
 
-Ao longo da Terceira Era, Glória consolidou uma extensa rede diplomática com praticamente todos os grandes povos de Gaeliam.
+Ao longo da Terceira Era, Glória consolidou uma extensa rede diplomática com praticamente todos os grandes povos de Gael.
 
 Com [[A Mesa/Regiões & Geopolítica/Ana\|Ana]], mantém uma relação marcada por séculos de comércio, intercâmbio técnico e rivalidade política. A [[A Mesa/Eventos/Guerra Anã\|Guerra Anã]] permanece como uma ferida recente na história de ambos os reinos, embora atualmente prevaleçam relações diplomáticas estáveis e intenso comércio.
 

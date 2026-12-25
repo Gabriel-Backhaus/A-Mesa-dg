@@ -70,7 +70,7 @@ Em vez de conquistar tribos vizinhas, Henrick ofereceu segurança. Famílias int
 
 Com o crescimento de novas aldeias, outros Herrs passaram a governar diferentes comunidades, reconhecendo gradualmente a autoridade do governante de Wandenburg como **Grande Herr**, título que permanece associado aos reis de Súndria até os dias atuais.
 
-Ao longo dos séculos, Súndria expandiu sua influência por meio da colonização, do comércio e da defesa de suas fronteiras. A relação constante com [[A Mesa/Regiões & Geopolítica/Ana\|Ana]], [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]] e as tribos bárbaras moldou profundamente sua cultura, tornando o reino uma ponte entre diferentes povos do norte de [[Gaeliam\|Gaeliam]].
+Ao longo dos séculos, Súndria expandiu sua influência por meio da colonização, do comércio e da defesa de suas fronteiras. A relação constante com [[A Mesa/Regiões & Geopolítica/Ana\|Ana]], [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]] e as tribos bárbaras moldou profundamente sua cultura, tornando o reino uma ponte entre diferentes povos do norte de [[A Mesa/Regiões & Geopolítica/Gael\|Gael]].
 
 # Culinária
 
