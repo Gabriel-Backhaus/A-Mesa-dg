@@ -1,17 +1,58 @@
 {% from "components/user/mesa-banner-utils.njk" import bannerUrl %}
-{% set links = bannerLinks or bannerlinks or (frontmatter and (frontmatter.bannerLinks or frontmatter["banner-links"])) or [] %}
-{# Hyphenated YAML keys are accessible through the current collection item's data. #}
-{% if not (links | length) and page and collections and collections.all %}
+{# Preserve the original ungrouped links and discover custom categories. #}
+{% set noteData = {} %}
+{% if page and collections and collections.all %}
   {% for current in collections.all %}
     {% if ((page.inputPath and current.inputPath == page.inputPath) or current.url == page.url) and current.data %}
-      {% set links = current.data["banner-links"] or (current.data["dg-note-properties"] and current.data["dg-note-properties"]["banner-links"]) or [] %}
+      {% set noteData = current.data %}
     {% endif %}
   {% endfor %}
 {% endif %}
-{% if links is string %}{% set links = links.split(",") %}{% endif %}
-{% if links and links is iterable and links is not string and links | length %}
+{% set groups = [] %}
+{% set general = bannerLinks or bannerlinks or (frontmatter and (frontmatter.bannerLinks or frontmatter["banner-links"])) or noteData["banner-links"] or (noteData["dg-note-properties"] and noteData["dg-note-properties"]["banner-links"]) or [] %}
+{% if general is string %}{% set general = general.split(",") %}{% endif %}
+{% if general is iterable and general is not string and general | length %}
+  {% set valid = [] %}
+  {% for value in general %}
+    {% if value is string and (value | trim) %}{% set valid = valid.concat([value]) %}{% endif %}
+  {% endfor %}
+  {% if valid | length %}{% set groups = groups.concat([{label: "", links: valid}]) %}{% endif %}
+{% endif %}
+{# Digital Garden serializes user note properties inside dg-note-properties.
+   Also accept raw YAML and frontmatter for compatibility. The first valid
+   occurrence of a category wins; categories retain published key order. #}
+{% set seen = [] %}
+{% set sources = [noteData["dg-note-properties"], noteData, frontmatter, noteData.frontmatter] %}
+{% for source in sources %}
+  {% if source and source is mapping %}
+    {% for key, value in source %}
+      {% if key is string and key.indexOf("banner-links-") == 0 and key.length > 13 and seen.indexOf(key) == -1 %}
+        {% set label = key.slice(13) | replace("-", " ") | trim %}
+        {% if label %}
+          {% set label = label.slice(0, 1).toUpperCase() ~ label.slice(1) %}
+          {% set values = value %}
+          {% if values is string %}{% set values = values.split(",") %}{% endif %}
+          {% if values and values is iterable and values is not string %}
+            {% set valid = [] %}
+            {% for requested in values %}
+              {% if requested is string and (requested | trim) %}{% set valid = valid.concat([requested]) %}{% endif %}
+            {% endfor %}
+            {% if valid | length %}
+              {% set groups = groups.concat([{label: label, links: valid}]) %}
+              {% set seen = seen.concat([key]) %}
+            {% endif %}
+          {% endif %}
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+{% if groups | length %}
 <nav class="mesa-banner-navigation" aria-label="Artigos relacionados">
-  <ul class="mesa-banner-list">
+  {% for group in groups %}
+    {% if group.label %}<section class="mesa-banner-group" aria-label="{{ group.label | escape }}"><h2 class="mesa-banner-heading">{{ group.label | escape }}</h2>{% endif %}
+    <ul class="mesa-banner-list">
+    {% set links = group.links %}
   {% for requested in links %}
     {% if requested and requested is string %}
       {% set ref = requested | trim %}
@@ -47,6 +88,8 @@
       {% endif %}
     {% endif %}
   {% endfor %}
-  </ul>
+    </ul>
+    {% if group.label %}</section>{% endif %}
+  {% endfor %}
 </nav>
 {% endif %}
