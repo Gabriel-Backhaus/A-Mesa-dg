@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Povos/Anões/Anões/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Povos/Anões/Anões/","dg-note-properties":{"banner":"/img/user/Imagens/anoes.jpg"}}
 ---
 
 > A mão do criador.

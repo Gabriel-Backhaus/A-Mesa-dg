@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Povos/Humanos/Humanos/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Povos/Humanos/Humanos/","dg-note-properties":{"banner":"/img/user/Imagens/humanos.jpg"}}
 ---
 
 # História:

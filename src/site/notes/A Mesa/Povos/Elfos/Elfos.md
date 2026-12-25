@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Povos/Elfos/Elfos/","dg-note-properties":{"banner":"/img/user/Imagens/mapa-a-mesa.jpg"}}
+{"dg-publish":true,"permalink":"/A Mesa/Povos/Elfos/Elfos/","dg-note-properties":{"banner":"/img/user/Imagens/elfos.jpg"}}
 ---
 
 > Sonhos da Bruma.
