@@ -10,4 +10,4 @@ Muito usados por sua resistência excepcional e grande estabilidade em terrenos 
 
 Uroks sempre conseguem encontrar seu rebanho, mesmo depois de separados por grandes distancias. os [[A Mesa/Povos/Orcs/Orcs\|orcs]] [[A Mesa/Povos/Orcs/Tur'angor\|Tur'angor]] costumam usá-los para voltar á caravana.
 
-![ChatGPT Image 7 de jun. de 2026, 15_16_44 1.png](/img/user/Imagens/ChatGPT%20Image%207%20de%20jun.%20de%202026,%2015_16_44%201.png)
+![[ChatGPT Image 7 de jun. de 2026, 15_16_44 1.png\|ChatGPT Image 7 de jun. de 2026, 15_16_44 1.png]]
