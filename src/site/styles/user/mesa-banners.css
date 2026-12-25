@@ -131,7 +131,7 @@ main.content > header + .mesa-cover {
 main.content > header + .mesa-cover {
   position: relative;
   align-self: stretch;
-  aspect-ratio: 3.4 / 1;
+  aspect-ratio: 1.7 / 1;
   min-height: 8rem;
   min-width: 0;
 }
@@ -169,5 +169,5 @@ main.content > header:has(+ .mesa-cover) > h1 {
   text-shadow: 0 2px 6px rgba(0,0,0,.7);
 }
 @media (max-width: 600px) {
-  main.content > header + .mesa-cover { aspect-ratio: 2.4 / 1; }
+  main.content > header + .mesa-cover { aspect-ratio: 1 / 1; }
 }
