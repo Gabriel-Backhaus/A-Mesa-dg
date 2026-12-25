@@ -1,0 +1,119 @@
+/* A Mesa — covers and navigation. Scoped classes; no global theme overrides. */
+.mesa-cover {
+  margin: 0 0 1.4rem;
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--background-secondary, #242424);
+}
+.mesa-cover picture { display: block; width: 100%; }
+.mesa-cover img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 3.4 / 1;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+}
+.mesa-banner-navigation { margin: 1.35rem 0 1.8rem; }
+.mesa-banner-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .7rem;
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.mesa-banner-list .mesa-banner-item {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.mesa-banner-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 86px;
+  aspect-ratio: 5 / 1;
+  padding: 1rem 1.15rem;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border, #444);
+  background: var(--background-secondary, #242424);
+  color: #fff !important;
+  text-decoration: none !important;
+  box-sizing: border-box;
+}
+.mesa-banner-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.32) 65%, rgba(0,0,0,.14));
+  pointer-events: none;
+}
+.mesa-banner-card .mesa-banner-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+  transition: transform .22s ease;
+}
+.mesa-banner-title {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(1.05rem, 3vw, 1.6rem);
+  font-weight: 650;
+  line-height: 1.15;
+  text-shadow: 0 1px 4px rgba(0,0,0,.55);
+}
+/* Digital Garden's image optimizer may wrap the original img in picture. */
+.mesa-banner-card picture.mesa-banner-image { display: block; }
+.mesa-banner-card picture.mesa-banner-image img {
+  position: static;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+}
+.mesa-banner-card:hover > .mesa-banner-image { transform: scale(1.035); }
+.mesa-banner-card:focus-visible { outline: 3px solid var(--interactive-accent, #aab7ff); outline-offset: 3px; }
+.mesa-banner-card--text {
+  min-height: 62px;
+  aspect-ratio: auto;
+  color: var(--text-normal, #eee) !important;
+}
+.mesa-banner-card--text::after { background: none; }
+.mesa-banner-card--text .mesa-banner-title,
+.mesa-banner-item--unavailable .mesa-banner-title { text-shadow: none; }
+.mesa-banner-list .mesa-banner-item--unavailable {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  color: var(--text-muted, #aaa);
+  border: 1px dashed var(--background-modifier-border, #666);
+  border-radius: 8px;
+  padding: .65rem 1rem !important;
+}
+.mesa-banner-item--unavailable .mesa-banner-title { font-size: 1rem; }
+@media (max-width: 600px) {
+  .mesa-cover img { aspect-ratio: 2.4 / 1; }
+  .mesa-banner-card { aspect-ratio: 3.8 / 1; padding: .7rem .8rem; }
+  .mesa-banner-card--text { aspect-ratio: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mesa-banner-card .mesa-banner-image { transition: none; }
+  .mesa-banner-card:hover > .mesa-banner-image { transform: none; }
+}
