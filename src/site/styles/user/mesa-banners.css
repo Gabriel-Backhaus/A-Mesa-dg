@@ -184,11 +184,22 @@ main.content > header:has(+ .mesa-cover) > h1 {
   }
 
   .mesa-banner-card:not(.mesa-banner-card--text) {
-    aspect-ratio: 4 / 3;
+    /* Altura equivalente ao banner antigo de largura inteira (5:1). */
+    aspect-ratio: auto;
+    min-height: max(86px, 20cqi);
   }
 
   .mesa-banner-title {
     font-size: 1.25rem;
     overflow-wrap: anywhere;
+  }
+}
+
+/* Preserva a altura anterior também quando a regra móvel de 3.8:1 se aplica. */
+@media (max-width: 600px) {
+  @container (min-width: 480px) {
+    .mesa-banner-card:not(.mesa-banner-card--text) {
+      min-height: max(86px, 26.3158cqi);
+    }
   }
 }
