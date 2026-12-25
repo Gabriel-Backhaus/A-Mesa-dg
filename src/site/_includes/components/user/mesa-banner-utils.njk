@@ -1,0 +1,14 @@
+{# Resolve an uploaded banner filename or a public URL. Escape at the point of output. #}
+{% macro bannerUrl(value) -%}
+  {%- if value and value is string -%}
+    {%- set v = value | trim -%}
+    {%- if v.length >= 2 and ((v[0] == '"' and v[v.length - 1] == '"') or (v[0] == "'" and v[v.length - 1] == "'")) -%}
+      {%- set v = v.slice(1, -1) | trim -%}
+    {%- endif -%}
+    {%- if v.indexOf("https://") == 0 or (v.indexOf("/") == 0 and v.indexOf("//") != 0) -%}
+      {{- v -}}
+    {%- elif v and v.indexOf("/") == -1 and v.indexOf("\\") == -1 and v.indexOf(":") == -1 and v.indexOf("..") == -1 and (v | lower).match(r/\.(webp|png|jpe?g|gif|avif)$/) -%}
+      /img/banners/{{- v -}}
+    {%- endif -%}
+  {%- endif -%}
+{%- endmacro %}
