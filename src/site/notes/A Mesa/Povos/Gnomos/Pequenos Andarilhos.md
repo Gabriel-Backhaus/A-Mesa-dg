@@ -2,22 +2,22 @@
 {"dg-publish":true,"permalink":"/A Mesa/Povos/Gnomos/Pequenos Andarilhos/","dg-note-properties":{}}
 ---
 
-Os **pequenos andarilhos** são um povo nômade de [[A Mesa/Povos/Gnomos/Gnomos\|Gnomos]] das planícies de [[Aljanub\|Aljanub]]. Em geral são um povo de pastores e comerciantes extremamente resilientes.
+Os **pequenos andarilhos** são um povo nômade de [[A Mesa/Povos/Gnomos/Gnomos\|Gnomos]] das planícies de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]]. Em geral são um povo de pastores e comerciantes extremamente resilientes.
 
 # Religião:
 
 Os Pequenos Andarilhos são tradicionalmente [[A Mesa/Religiões/Duodecalismo\|duodecalistas]], com especial devoção a [[Enlil\|Enlil]], deus dos ventos, dos céus e das viagens. Muitos acreditam que os ventos carregam sinais divinos e que toda jornada possui um propósito, ainda que ele nem sempre seja compreendido imediatamente.
 
-Por viverem espalhados por [[Aljanub\|Aljanub]], os Pequenos Andarilhos também mantêm forte contato com o [[A Mesa/Religiões/Enoquismo\|Enoquismo]], religião amplamente difundida na região. Independentemente da fé seguida, os Pequenos Andarilhos costumam enxergar a própria estrada como uma fonte de aprendizado, acreditando que o movimento, a experiência e a descoberta são partes fundamentais da vida.
+Por viverem espalhados por [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]], os Pequenos Andarilhos também mantêm forte contato com o [[A Mesa/Religiões/Enoquismo\|Enoquismo]], religião amplamente difundida na região. Independentemente da fé seguida, os Pequenos Andarilhos costumam enxergar a própria estrada como uma fonte de aprendizado, acreditando que o movimento, a experiência e a descoberta são partes fundamentais da vida.
 
 # Estrutura e Sociedade:
 
-Os Pequenos Andarilhos organizam-se em caravanas nômades de 20 a até 500 indivíduos, que percorrem as estradas, planícies, desertos e montanhas de [[Aljanub\|Aljanub]]. Cada caravana funciona como uma comunidade autônoma composta por famílias, artesãos, pastores, comerciantes e outros especialistas.
+Os Pequenos Andarilhos organizam-se em caravanas nômades de 20 a até 500 indivíduos, que percorrem as estradas, planícies, desertos e montanhas de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]]. Cada caravana funciona como uma comunidade autônoma composta por famílias, artesãos, pastores, comerciantes e outros especialistas.
 
 A autoridade costuma ser exercida pelo **Primeiro Andarilho**, responsável por coordenar a caravana e mediar decisões importantes. Entre os Pequenos Andarilhos, prestígio e liderança são conquistados através da experiência e da competência, especialmente na arte da viagem, da negociação e da sobrevivência em regiões remotas.
 # Economia:
 
-A economia dos Pequenos Andarilhos é baseada no transporte, no comércio e no pastoreio. Suas caravanas percorrem grandes distâncias transportando mercadorias, informações e viajantes entre cidades, oásis e reinos de [[Aljanub\|Aljanub]], tornando-os uma presença constante nas estradas do continente.
+A economia dos Pequenos Andarilhos é baseada no transporte, no comércio e no pastoreio. Suas caravanas percorrem grandes distâncias transportando mercadorias, informações e viajantes entre cidades, oásis e reinos de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]], tornando-os uma presença constante nas estradas do continente.
 
 # Força Militar:
 
@@ -27,7 +27,7 @@ Em combate, os Pequenos Andarilhos valorizam mobilidade, informação e posicion
 
 # Culinária:
 
-A culinária dos Pequenos Andarilhos foi moldada pelas estradas de [[Aljanub\|Aljanub]]. Seus pratos privilegiam ingredientes duráveis, fáceis de transportar e capazes de sustentar longas jornadas. Apesar disso, os gnomos andarilhos são conhecidos por transformar refeições simples em verdadeiras demonstrações de habilidade culinária.
+A culinária dos Pequenos Andarilhos foi moldada pelas estradas de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]]. Seus pratos privilegiam ingredientes duráveis, fáceis de transportar e capazes de sustentar longas jornadas. Apesar disso, os gnomos andarilhos são conhecidos por transformar refeições simples em verdadeiras demonstrações de habilidade culinária.
 
 Compartilhar alimentos é uma tradição importante entre as caravanas. Refeições coletivas ao redor da fogueira são momentos de descanso, troca de histórias e negociação, e muitos Pequenos Andarilhos acreditam que nenhuma viagem está completa sem uma boa refeição ao final do dia.
 

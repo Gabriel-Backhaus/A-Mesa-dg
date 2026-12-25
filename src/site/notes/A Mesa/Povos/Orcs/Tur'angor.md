@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/A Mesa/Povos/Orcs/Tur'angor/","dg-note-properties":{}}
 ---
 
-Os **tur'angor** são um povo de [[A Mesa/Povos/Orcs/Orcs\|Orcs]] distribuídos pelas planícies rochosas e frias do sul de [[Aljanub\|Aljanub]]. São um povo seminômade tradicionalista e muito espiritualizado, composto principalmente de pastores, caçadores, guerreiros e saqueadores.
+Os **tur'angor** são um povo de [[A Mesa/Povos/Orcs/Orcs\|Orcs]] distribuídos pelas planícies rochosas e frias do sul de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]]. São um povo seminômade tradicionalista e muito espiritualizado, composto principalmente de pastores, caçadores, guerreiros e saqueadores.
 
 # História
 

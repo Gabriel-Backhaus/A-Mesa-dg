@@ -9,7 +9,7 @@
 Os primeiros gnomos viviam nas extremas terras no sul, onde hoje é Guerra, durante a [[A Mesa/Eventos/Segunda Era\|Segunda Era]] suas terras foram invadidas e saqueadas pelos [[A Mesa/Povos/Orcs/Orcs\|Orcs]], e houve a primeira diáspora, quando eles fugiram em massa para Aljanub, hoje, no entanto, há gnomos espalhados por praticamente toda a Mesa.
 
 # Povos Gnomos:
-Os [[A Mesa/Povos/Gnomos/Pequenos Andarilhos\|Pequenos Andarilhos]] das planícies de [[Aljanub\|Aljanub]].
+Os [[A Mesa/Povos/Gnomos/Pequenos Andarilhos\|Pequenos Andarilhos]] das planícies de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]].
 Os [[A Mesa/Povos/Gnomos/Chikyu\|Chikyu]], de [[Toir\|Toir]].
 Os [[A Mesa/Povos/Gnomos/Pilzsteinlish\|Pilzsteinlish]], do Protetorado de [[Pilzstein\|Pilzstein]].
 Os [[A Mesa/Povos/Gnomos/Doucevienne\|Doucevienne]], do Protetorado de [[Doucevie\|Doucevie]].

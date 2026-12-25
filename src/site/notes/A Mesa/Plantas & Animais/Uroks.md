@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/A Mesa/Plantas & Animais/Uroks/","dg-note-properties":{}}
 ---
 
-Os **urok** são grandes herbívoros das planícies frias e dos contrafortes rochosos de [[Aljanub\|Aljanub]] Sul. Possuem corpo robusto, pescoço poderoso e uma espessa camada de gordura e pelos que os protege dos ventos gelados.
+Os **urok** são grandes herbívoros das planícies frias e dos contrafortes rochosos de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]] Sul. Possuem corpo robusto, pescoço poderoso e uma espessa camada de gordura e pelos que os protege dos ventos gelados.
 
 São utilizados como montarias pesadas, animais de carga e fonte de leite, couro e carne. Um urok pode transportar grandes quantidades de suprimentos por semanas sem demonstrar sinais de fadiga, qualidade extremamente valorizada pelos povos nômades.
 

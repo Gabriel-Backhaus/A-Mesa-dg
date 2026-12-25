@@ -9,7 +9,7 @@
 Ao longo da história, impérios [[A Mesa/Povos/Humanos/Humanos\|humanos]] ascenderam e caíram, reinos [[A Mesa/Povos/Anões/Anões\|anões]] ergueram fortalezas monumentais, [[A Mesa/Povos/Elfos/Elfos\|elfos]] perderam antigas florestas e os [[A Mesa/Povos/Orcs/Orcs\|orcs]] marcharam em grandes guerras. Os goblins estiveram presentes em todos esses acontecimentos, mas quase nunca como protagonistas. Enquanto outros povos lutavam pelo controle do mundo, eles aprendiam a viver entre as suas mudanças, abandonando assentamentos condenados, reaproveitando ruínas e reconstruindo suas vidas onde fosse necessário.
 
 # Povos Goblins:
-Os [[A Mesa/Povos/Goblins/Goblins de Aljanub\|goblins de Aljanub]], de [[Aljanub\|Aljanub]].
+Os [[A Mesa/Povos/Goblins/Goblins de Aljanub\|goblins de Aljanub]], de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]].
 Os [[A Mesa/Povos/Goblins/Goblins de Guerra\|goblins de Guerra]], de [[Guerra\|Guerra]].
 Os [[A Mesa/Povos/Goblins/Goblins de Lartuath\|goblins de Lartuath]], de [[Lartuath\|Lartuath]].
 Os [[A Mesa/Povos/Goblins/Goblins de Plagan\|goblins de Plagan]], de [[A Mesa/Regiões & Geopolítica/Plagan\|Plagan]].

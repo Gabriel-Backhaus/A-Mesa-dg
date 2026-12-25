@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/A Mesa/Povos/Anões/Faceraras/","dg-note-properties":{}}
 ---
 
-**Üz-nadir**, ou faceraras, são um povo [[A Mesa/Povos/Anões/Anões\|anão]] das montanhas ao norte de [[Aljanub\|Aljanub]]. São um povo de mercadores e burgueses e praticamente a cultura dominante de [[Fendagan\|Fendagan]].
+**Üz-nadir**, ou faceraras, são um povo [[A Mesa/Povos/Anões/Anões\|anão]] das montanhas ao norte de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]]. São um povo de mercadores e burgueses e praticamente a cultura dominante de [[Fendagan\|Fendagan]].
 
 # Religião:
 
@@ -20,7 +20,7 @@ Séculos de convivência com [[A Mesa/Povos/Humanos/Humanos\|Humanos]], [[A Mesa
 
 # Economia:
 
-A economia facerara é baseada no comércio, nas finanças e na circulação de riquezas. Embora as montanhas ao norte de [[Aljanub\|Aljanub]] possuam importantes reservas de ouro, prata e platina, a maior parte da prosperidade dos Üz-nadir provém de [[Fendagan\|Fendagan]], onde mercadores controlam caravanas, armazéns, casas de câmbio, bancos e boa parte do fluxo comercial da região.
+A economia facerara é baseada no comércio, nas finanças e na circulação de riquezas. Embora as montanhas ao norte de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]] possuam importantes reservas de ouro, prata e platina, a maior parte da prosperidade dos Üz-nadir provém de [[Fendagan\|Fendagan]], onde mercadores controlam caravanas, armazéns, casas de câmbio, bancos e boa parte do fluxo comercial da região.
 
 Os Faceraras mantêm relações comerciais com praticamente todos os povos de Aljanub, atuando como intermediários entre cidades, tribos nômades e reinos estrangeiros. Muitos dos produtos que chegam aos mercados de Fendagan passam pelas mãos de comerciantes anões em algum momento de sua jornada.
 
@@ -40,7 +40,7 @@ A infantaria pesada facerara atua principalmente na proteção de centros urbano
 ## Heimlichkeites:
 Os heimlichkeites faceraras são frequentemente recrutados entre ladrões, espiões e caçadores de recompensas. Especializam-se em espionagem, infiltração e coleta de informações, sendo amplamente utilizados para neutralizar grupos de contrabandistas, ladrões ou mesmo rivais comerciais.
 ## Schnell:
-Os schnell Üz-nadir são empregados como escoltas de caravanas, mensageiros e patrulheiros das rotas comerciais. Acostumados a percorrer grandes distâncias pelos desertos e montanhas do norte de [[Aljanub\|Aljanub]], destacam-se pela resistência e capacidade de reação rápida.
+Os schnell Üz-nadir são empregados como escoltas de caravanas, mensageiros e patrulheiros das rotas comerciais. Acostumados a percorrer grandes distâncias pelos desertos e montanhas do norte de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]], destacam-se pela resistência e capacidade de reação rápida.
 ## Bewachen:
 Os bewachen faceraras protegem muralhas, portões, armazéns e tesouros. Também são frequentemente destacados para acompanhar carregamentos de grande valor, atuando como guardas profissionais a serviço das principais casas mercantes de Fendagan. Diz-se que os ladrões temem ainda mais as caravanas anãs quando não veem seus guarda-costas.
 
@@ -56,6 +56,6 @@ Carne defumada coberta por uma crosta crocante de especiarias douradas oriundas 
 ### Händlerpastett
 Massa recheada com carne, legumes, cogumelos e ervas aromáticas. Popular entre mercadores por conservar-se bem durante viagens e caravanas.
 ### Gewürzbier
-Cerveja anã aromatizada com cravo e outras especiarias importadas de diversas regiões de [[Aljanub\|Aljanub]]. Cada casa mercante costuma possuir sua própria receita.
+Cerveja anã aromatizada com cravo e outras especiarias importadas de diversas regiões de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]]. Cada casa mercante costuma possuir sua própria receita.
 ### Silberwein
 Vinho branco leve muito apreciado pelas famílias mais ricas de Fendagan. Frequentemente servido durante negociações, casamentos e celebrações de alta relevância, considerado um presente de extrema consideração.

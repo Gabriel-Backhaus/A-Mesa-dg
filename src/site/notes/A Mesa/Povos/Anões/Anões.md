@@ -15,7 +15,7 @@ Os [[A Mesa/Povos/Anões/Alvabarbas\|Alvabarbas]], de [[Hoherschnee\|Hoherschnee
 Os [[A Mesa/Povos/Anões/Grutafundas\|Grutafundas]], de [[Huntelgrunt\|Huntelgrunt]].
 Os [[A Mesa/Povos/Anões/Barbenbrasas\|Barbenbrasas]], de [[Eisenfeuer\|Eisenfeuer]].
 Os [[A Mesa/Povos/Anões/Troncofortes\|Troncofortes]], de [[Eisenhol\|Eisenhol]].
-Os [[A Mesa/Povos/Anões/Faceraras\|Faceraras]], das montanhas nortenhas de [[Aljanub\|Aljanub]] e da cidade de [[Fendagan\|Fendagan]].
+Os [[A Mesa/Povos/Anões/Faceraras\|Faceraras]], das montanhas nortenhas de [[A Mesa/Regiões & Geopolítica/Aljanub\|Aljanub]] e da cidade de [[Fendagan\|Fendagan]].
 
 # Morfologia:
 
