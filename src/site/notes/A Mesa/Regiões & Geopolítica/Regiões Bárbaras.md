@@ -6,15 +6,15 @@
 > 
 > [[A Mesa/Personalidades/Professor Álvaro de Oliveira\|Professor Álvaro de Oliveira]], 464 T.E.
 
-As **Regiões Bárbaras** ocupam a vasta faixa setentrional de [[Lartuath\|Lartuath]], estendendo-se por montanhas, fiordes, florestas e planícies ao norte de [[A Mesa/Regiões & Geopolítica/Norden\|Norden]] e a oeste de [[Toir\|Toir]]. Apesar do nome pelo qual são conhecidas nas terras civilizadas, não constituem uma nação nem um povo único, mas um conjunto de dezenas de tribos aparentadas que compartilham antigas raízes linguísticas e culturais.
+As **Regiões Bárbaras** ocupam a vasta faixa setentrional de [[Lartuath\|Lartuath]], estendendo-se por montanhas, fiordes, florestas e planícies ao norte de [[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]] e a oeste de [[Toir\|Toir]]. Apesar do nome pelo qual são conhecidas nas terras civilizadas, não constituem uma nação nem um povo único, mas um conjunto de dezenas de tribos aparentadas que compartilham antigas raízes linguísticas e culturais.
 
-Cada tribo possui seus próprios costumes, crenças, formas de governo e tradições. Algumas mantêm relações comerciais frequentes com os reinos do sul, enquanto outras vivem quase completamente isoladas. Ao longo da história, muitas dessas comunidades deram origem aos povos que posteriormente fundariam [[A Mesa/Regiões & Geopolítica/Norden\|Norden]], preservando, porém, modos de vida muito mais antigos.
+Cada tribo possui seus próprios costumes, crenças, formas de governo e tradições. Algumas mantêm relações comerciais frequentes com os reinos do sul, enquanto outras vivem quase completamente isoladas. Ao longo da história, muitas dessas comunidades deram origem aos povos que posteriormente fundariam [[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]], preservando, porém, modos de vida muito mais antigos.
 
 # Religião
 
 As crenças variam consideravelmente entre as tribos.
 
-O [[A Mesa/Religiões/Duodecalismo\|Duodecalismo]] é uma das religiões mais difundidas da região e antecede a própria fundação de [[A Mesa/Regiões & Geopolítica/Norden\|Norden]]. As interpretações dos Doze Deuses, entretanto, costumam variar de uma comunidade para outra, refletindo tradições preservadas por séculos antes da unificação religiosa promovida pelos reinos do sul.
+O [[A Mesa/Religiões/Duodecalismo\|Duodecalismo]] é uma das religiões mais difundidas da região e antecede a própria fundação de [[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]]. As interpretações dos Doze Deuses, entretanto, costumam variar de uma comunidade para outra, refletindo tradições preservadas por séculos antes da unificação religiosa promovida pelos reinos do sul.
 
 O [[A Mesa/Religiões/Animismo\|animismo]] é igualmente comum. Diferentemente da veneração da natureza em si, seus seguidores cultuam espíritos antigos, elementais e dragões que habitam determinadas montanhas, florestas, lagos ou rios. A presença de uma dessas entidades costuma influenciar profundamente a vida da comunidade, originando santuários, rituais e até tabus próprios.
 
@@ -50,6 +50,6 @@ As tribos costeiras realizam expedições marítimas com frequência. Muitas tê
 
 Com [[A Mesa/Regiões & Geopolítica/Ana\|Ana]] e [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]], costumam haver contatos ocasionais e até mesmo acordos comerciais, assim como ataques de saqueadores.
 
-[[A Mesa/Regiões & Geopolítica/Norden\|Norden]] mantém os laços mais estreitos, compartilhando antigas raízes culturais e recebendo continuamente migrantes. Muitos bárbaros acabam servindo como mercenários ou se estabelecendo em território nordeniano.
+[[A Mesa/Regiões & Geopolítica/Sundrar\|Sundrar]] mantém os laços mais estreitos, compartilhando antigas raízes culturais e recebendo continuamente migrantes. Muitos bárbaros acabam servindo como mercenários ou se estabelecendo em território nordeniano.
 
 Já os reinos do sul frequentemente enxergam as Regiões Bárbaras como uma terra de saqueadores e navegadores perigosos.

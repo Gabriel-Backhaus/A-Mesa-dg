@@ -10,7 +10,8 @@ Os Alvabarbas são considerados o povo mais devoto entre os anões de Ana. Embor
 
 # Estrutura e Sociedade:
 
-A sociedade alvabarba é organizada ao redor das casas familiares. A autoridade política deriva diretamente da estrutura da família, e espera-se que todos respeitem as decisões dos patriarcas e matriarcas de sua linhagem. Entre os Alvabarbas, registros de descendência podem chegar a extensões milenares, e são seguidos com especial rigor.
+A sociedade alvabarba é organizada ao redor das casas familiares. A autoridade política deriva diretamente da estrutura da família, e espera-se que todos respeitem as decisões dos patriarcas e matriarcas de sua linhagem. Entre os alvabarbas, registros de descendência podem chegar a extensões milenares, e são seguidos com especial rigor.
+
 # Economia:
 
 A economia de Hoherschnee é baseada na mineração, pecuária de montanha e administração das rotas que atravessam o norte de Ana. Embora possua minas produtivas e manufaturas próprias, o kreis é mais conhecido por suas famílias mercantis, escribas e administradores do que por seus grandes centros industriais.

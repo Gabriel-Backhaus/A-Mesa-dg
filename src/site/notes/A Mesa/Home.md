@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Home/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Home/","tags":["gardenEntry"],"dg-note-properties":{"banner-links":"Elfos, Humanos, Anões"}}
 ---
 
 # Índice Geral:
