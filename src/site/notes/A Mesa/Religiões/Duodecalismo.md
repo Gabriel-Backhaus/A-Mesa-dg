@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Religiões/Duodecalismo/","dg-note-properties":{"banner":"/img/user/Imagens/duodecalismo.jpg"}}
+{"dg-publish":true,"permalink":"/A Mesa/Religiões/Duodecalismo/","dg-note-properties":{"banner":"/img/user/Imagens/duodecalismo.png"}}
 ---
 
 O **Duodecalismo** é a principal religião politeísta da Mesa, predominante em grande parte de [[Toir\|Toir]] e [[Lartuath\|Lartuath]], embora seus seguidores possam ser encontrados em praticamente todos os continentes. Seu nome deriva do culto aos **Doze Deuses**, as doze coroas divinas que governam a realidade. Embora cada divindade seja tradicionalmente associada a aspectos específicos da existência, todos os doze possuem autoridade absoluta sobre todo o universo.
