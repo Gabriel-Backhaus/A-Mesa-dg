@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A Mesa/Eventos/Guerra Anã/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A Mesa/Eventos/Guerra Anã/","dg-note-properties":{"banner":"/img/user/Imagens/Guerra-Anã.jpg"}}
 ---
 
 A Guerra Anã foi um conflito ocorrido durante os primeiros séculos da [[A Mesa/Eventos/Terceira Era\|Terceira Era]], envolvendo principalmente os reinos de [[A Mesa/Regiões & Geopolítica/Ana\|Ana]] e [[A Mesa/Regiões & Geopolítica/Gloria\|Gloria]]. Seu estopim foi uma disputa comercial acerca do acesso ao [[Canal de Luneth\|Canal de Luneth]] e às rotas marítimas do [[Mare Magnum\|Mare Magnum]].
