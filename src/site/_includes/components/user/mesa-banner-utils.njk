@@ -12,3 +12,14 @@
     {%- endif -%}
   {%- endif -%}
 {%- endmacro %}
+
+/* Capas dos artigos com o dobro da altura */
+main.content > header + .mesa-cover {
+    aspect-ratio: 1.7 / 1;
+}
+
+@media (max-width: 600px) {
+    main.content > header + .mesa-cover {
+        aspect-ratio: 1.2 / 1;
+    }
+}
